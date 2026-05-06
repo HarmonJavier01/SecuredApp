@@ -1,0 +1,4 @@
+Account Email,TOTP Secret Key (Manual Entry),Current OTP Code,Status,Expiration (Seconds)
+admin@example.com,PUKTS5HDBXZR3TPGZEGD72DCW4AUUDNP,000000,Active,30
+user@example.com,PUKTS5HDBXZR3TPGZEGD72DCW4AUUDNP,000000,Pending,30
+yourname@secureapp.com,[YOUR_ENCRYPTED_SECRET],123456,Active,30
